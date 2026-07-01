@@ -83,11 +83,11 @@ async function loadExpenses() {
                 </div>
 
                 ${
-                    expense.receiptImage
-                    ?
-                    `<img class="receipt-image" src="http://localhost:5000/uploads/receipts/${expense.receiptImage}">`
-                    :
-                    ""
+                        expense.receiptImage
+                        ?
+                        `<img class="receipt-image" src="http://localhost:5000/uploads/receipts/${expense.receiptImage}">`
+                        :
+                        ""
                 }
 
                 <div class="expense-actions">
